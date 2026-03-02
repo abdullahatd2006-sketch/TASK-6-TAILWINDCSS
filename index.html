@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Version</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800 border-x-[25px] border-gray-600">
+
+  <!-- HEADER -->
+  <header class="flex flex-col md:flex-row justify-between items-center p-5 bg-white">
+    <img src="logo.png" class="w-70" alt="logo">
+
+    <div class="text-center md:text-right">
+      <p class="text-red-700 text-xl font-bold">CALL OUR OFFICES NOW!</p>
+      <h2 class="text-4xl font-bold">540.433.6906</h2>
+      <p class="text-gray-600">Get Your Questions Answered Fast</p>
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="bg-red-900">
+    <ul class="flex flex-col md:flex-row justify-end text-white font-bold">
+      <li><a class="block px-5 py-3 hover:bg-gray-600" href="#">HOME</a></li>
+      <li><a class="block px-5 py-3 hover:bg-gray-600" href="#">BIOGRAPHY</a></li>
+      <li><a class="block px-5 py-3 hover:bg-gray-600" href="#">BLOG</a></li>
+      <li><a class="block px-5 py-3 hover:bg-gray-600" href="#">AREAS WE SERVE</a></li>
+      <li><a class="block px-5 py-3 hover:bg-gray-600" href="#">LIBRARY</a></li>
+      <li><a class="block px-5 py-3 hover:bg-gray-600" href="#">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="flex flex-col lg:flex-row gap-5 p-5">
+    <div class="lg:w-3/5">
+      <img src="gurantee_banner.gif" class="w-full" alt="">
+    </div>
+
+    <div class="lg:w-2/5 bg-cover bg-center p-6 border relative" style="background-image:url('form_bg.jpg')">
+      <div class=" p-4 font-bold">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3 mb-3">
+          <span class="bg-red-700 text-white px-4 py-2">QUESTIONS?</span>
+          <h2 class="text-lg">Have a <span class="text-blue-700">Question</span> About Your Case?</h2>
+        </div>
+
+        <p class="mb-3">Enter your information and get your questions answered quickly and discreetly.</p>
+
+        <form class="space-y-2">
+          <label for="">Name: <input class="w-50 border p-1 "></label> <br>
+          <label for=""> Email:<input class="w-50 border p-1"></label> <br>
+          <label for=""> Phone:<input class="w-50 border p-1"></label>
+          <textarea class="w-full border p-2" placeholder="Tell us about your case"></textarea><br>
+          100% privacy granteed<button class="bg-red-700 text-white px-4 py-2 w-full flex justify-between">
+            Ask Us About Your Case <img src="bullet_white_lrg.png" alt="">
+          </button>
+        </form>
+
+        <img src="confidential.png" class="absolute top-40 right-5 w-35 rotate-6 hidden md:block" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- BOXES -->
+  <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 p-5 ">
+    <div class="  flex flex-col items-center justify-center  h-30  p-2 border-r border-[#ddd]">
+      <h3 class="text-xl font-bold">CHARGED WITH DUI?</h3>
+      <span class="text-red-700 font-bold">FREE CASE EVALUATION</span>
+      <p class="mt-2">Being charged witha DUI
+        cab be scary.Get the help
+        you deserve. <br>
+        Click here to let us know
+        how we can help you with your case.</p>
+      <img src="paste_board.gif" alt="">
+      <button class="mt-3 bg-red-800 text-white px-3 py-2 flex">CLICK HERE <img src="bullet_white.gif" alt=""></button>
+    </div>
+
+    <div class=" flex flex-col items-center justify-center  h-30  p-2 border-r border-[#ddd]">
+      <h3 class="text-xl font-bold">LAW <span class="text-red-700">BLOG</span></h3>
+      <p>Learn more about virginia traffic laws.</p>
+      <img src="pic1.gif" alt="">
+      <button class="mt-3 bg-red-800 text-white px-3 py-2 flex">CLICK HERE<img src="bullet_white.gif" alt=""></button>
+      <hr>
+      <h3 class="text-xl font-bold">CASE <span class="text-red-700">RESULTS</span></h3>
+      <p>see how we help our clients
+        see our latest case result.</p>
+      <img src="order_icon.gif" alt="">
+      <button class="mt-3 bg-red-800 text-white px-3 py-2 flex">CLICK HERE<img src="bullet_white.gif" alt=""></button>
+
+    </div>
+
+    <div class=" flex flex-col items-center justify-center  h-30  p-2 border-r border-[#ddd] ">
+      <div class="flex"><img src="avo_rating_large.gif" alt=""><img src="national_college_large.gif" alt="">
+      </div>
+      <br>
+      <h3 class="text-xl font-bold">CERTIFICATES & <span class="text-red-700">CREDENTIALS</span></h3>
+      <p>Keefer law has protected the
+        rights of virginians for over 30 years.</p>
+      <button class="mt-3 bg-red-800 text-white px-3 py-2 flex">LEARN MORE <img src="bullet_white.gif" alt=""></button>
+    </div>
+
+  </section>
+  <hr />
+
+  <!-- CONTENT -->
+  <section class="flex flex-col lg:flex-row gap-5 p-5">
+
+    <!-- LEFT -->
+    <div class="max-w-[300px] pr-4 py-4 font-sans">
+
+      <h2 class="text-[22px] font-bold text-[#444] mb-5 tracking-tight">
+        PRACTICE <span class="text-[#800000]">AREAS</span>
+      </h2>
+
+      <div class="flex flex-col">
+
+        <div
+          class="small-box relative bg-[#9c9c9c] text-white p-[25px_20px] mb-[15px] font-bold text-[16px] border-l-[10px] border-[#8b0000] shadow-md group cursor-pointer">
+          <h4 class="uppercase tracking-wide">DUI & DWI</h4>
+          <span
+            class="absolute right-15px bottom-12px text-[13px] flex items-center gap-1 group-hover:text-gray-200 transition-colors">
+            LEARN MORE <img src="bullet_red.gif" alt="" class="inline-block">
+          </span>
+        </div>
+
+        <div
+          class="small-box relative bg-[#9c9c9c] text-white p-[25px_20px] mb-[15px] font-bold text-[16px] border-l-[10px] border-[#8b0000] shadow-md group cursor-pointer">
+          <h4 class="uppercase tracking-wide">Reckless Driving</h4>
+          <span
+            class="absolute right-[15px] bottom-[12px] text-[13px] flex items-center gap-1 group-hover:text-gray-200 transition-colors">
+            LEARN MORE <img src="bullet_red.gif" alt="" class="inline-block">
+          </span>
+        </div>
+
+        <div
+          class="small-box relative bg-[#9c9c9c] text-white p-[25px_20px] mb-[15px] font-bold text-[16px] border-l-[10px] border-[#8b0000] shadow-md group cursor-pointer">
+          <h4 class="uppercase tracking-wide">Speeding Tickets</h4>
+          <span
+            class="absolute right-[15px] bottom-[12px] text-[13px] flex items-center gap-1 group-hover:text-gray-200 transition-colors">
+            LEARN MORE <img src="bullet_red.gif" alt="" class="inline-block">
+          </span>
+        </div>
+
+        <div
+          class="small-box relative bg-[#9c9c9c] text-white p-[25px_20px] mb-[15px] font-bold text-[16px] border-l-[10px] border-[#8b0000] shadow-md group cursor-pointer">
+          <h4 class="uppercase tracking-wide">Traffic Violations</h4>
+          <span
+            class="absolute right-[15px] bottom-[12px] text-[13px] flex items-center gap-1 group-hover:text-gray-200 transition-colors">
+            LEARN MORE <img src="bullet_red.gif" alt="" class="inline-block">
+          </span>
+        </div>
+        <h3 class="text-xl font-bold">LEARN <span class="text-red-700">MORE</span> ABOUT</h3>
+        <br>
+        <br>
+        <div class="text-center">
+          <h4 class="text-[#979797]">MENU</h4>
+          <h4 class="text-[#979797]">AREA</h4>
+          <h4 class="text-[#979797]">HERE</h4>
+        </div>
+
+      </div>
+    </div>
+
+
+
+
+
+    <!-- CENTER -->
+    <div class="lg:w-2/4  p-4 ">
+      <h1 class="text-2xl font-bold mb-2">PAGE TITLE HERE</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae consectetur laborum non porro soluta
+        obcaecati dignissimos, accusamus error? Odit, ad accusamus adipisci sapiente culpa eligendi at necessitatibus
+        consectetur a maxime, perspiciatis libero tempore deserunt magni excepturi placeat explicabo harum eius tempora
+        saepe fuga doloribus aliquid nisi sit? Quam cumque repellat expedita, quo cupiditate neque sequi at hic, ut
+        similique consequuntur sapiente? Quod dolore beatae, expedita nostrum ut ipsam inventore labore molestiae,
+        reiciendis deleniti repellendus reprehenderit perferendis tenetur nihil excepturi aspernatur molestias quam
+        assumenda rem a. Itaque veritatis minima officia ducimus quos aut quo harum, aspernatur dolore beatae corporis,
+        commodi accusamus!</p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="lg:w-1/4 space-y-5">
+      <div class=" p-4 ">
+        <h2 class="font-bold">CLIENT <span class="text-red-700">TESTIMONIALS</span></h2>
+        <P>Read what others say
+          about Keefer Law Firm.</P>
+        <button class="mt-2 bg-red-800 text-white px-3 py-2 flex">CLICK HERE <img src="bullet_white.gif"
+            alt=""></button>
+      </div>
+
+      <div class=" p-4 ">
+        <h2 class="font-bold">DOWNLOAD <span class="text-red-700">FREE REPORTS </span></h2>
+        <P>Discover the truth about
+          Virginia Law.</P>
+        <button class="mt-2 bg-red-800 text-white px-3 py-2 flex">CLICK HERE <img src="bullet_white.gif"
+            alt=""></button>
+      </div>
+      <div class=" p-4 ">
+        <h2 class="font-bold">CONTACT<span class="text-red-700">OUR SERVICES</span></h2>
+        <P>Get your questions
+          answered right now.</P>
+        <button class="mt-2 bg-red-800 text-white px-3 py-2 flex ">CLICK HERE <img src="bullet_white.gif"
+            alt=""></button>
+      </div>
+      <img src="avo_rating_large.gif" alt="">
+      <img src="national_college_large.gif" alt="">
+
+      <div class="w-30 m-5">
+        <h3>FOLLOW US</h3>
+        <div class="flex">
+          <img src="fb_icon.gif" alt="">
+          <img src="twitter_icon.gif" alt="">
+          <img src="google_icon.gif" alt="">
+          <img src="linked_icon.gif" alt="">
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class=" w-full h-[25px] bg-repeat-x bg-contain" style="background-image: url('ft_bg.png');"></div>
+  </footer>
+
+</body>
+
+</html>
